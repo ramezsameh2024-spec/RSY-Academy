@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JavaScript Learning Hub</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#0f172a;
+    color:white;
+}
+
+header{
+    background:#1e293b;
+    padding:20px 10%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+    color:#38bdf8;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+}
+
+nav a:hover{
+    color:#38bdf8;
+}
+
+.hero{
+    min-height:80vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.hero h1{
+    font-size:60px;
+    margin-bottom:20px;
+}
+
+.hero span{
+    color:#38bdf8;
+}
+
+.hero p{
+    max-width:700px;
+    color:#cbd5e1;
+    line-height:1.8;
+}
+
+.btn{
+    margin-top:25px;
+    background:#38bdf8;
+    color:white;
+    text-decoration:none;
+    padding:12px 25px;
+    border-radius:8px;
+}
+
+.btn:hover{
+    background:#0ea5e9;
+}
+
+section{
+    padding:80px 10%;
+}
+
+.title{
+    text-align:center;
+    margin-bottom:40px;
+    font-size:40px;
+}
+
+.lesson-card{
+    background:#1e293b;
+    padding:25px;
+    border-radius:12px;
+    margin-bottom:20px;
+}
+
+.lesson-card h3{
+    color:#38bdf8;
+    margin-bottom:15px;
+}
+
+.lesson-card p{
+    line-height:1.8;
+}
+
+.code-box{
+    background:#000;
+    color:#00ff88;
+    padding:15px;
+    border-radius:10px;
+    margin-top:15px;
+    overflow:auto;
+}
+
+.demo-btn{
+    background:#38bdf8;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    border-radius:8px;
+    cursor:pointer;
+    margin-top:15px;
+}
+
+.demo-btn:hover{
+    background:#0ea5e9;
+}
+
+footer{
+    background:#1e293b;
+    text-align:center;
+    padding:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">RSY company</div>
+
+    <nav>
+    <a href="hooba.html">HOME</a>
+        <a href="#intro">Introduction</a>
+        <a href="#variables">Variables</a>
+        <a href="#functions">Functions</a>
+        <a href="#events">Events</a>
+        <a href="#summary">Summary</a>
+    </nav>
+</header>
+
+<section class="hero">
+
+    <h1>Learn <span>JavaScript</span></h1>
+
+    <p>
+        JavaScript is the language that makes websites interactive.
+        Learn how to create dynamic web applications.
+    </p>
+
+    <a href="#intro" class="btn">Start Learning</a>
+
+</section>
+
+<section id="intro">
+
+    <h2 class="title">What Is JavaScript?</h2>
+
+    <div class="lesson-card">
+        <h3>Introduction</h3>
+
+        <p>
+            JavaScript is a programming language used to make websites interactive.
+            It can change HTML content, respond to user actions, and create dynamic applications.
+        </p>
+    </div>
+
+</section>
+
+<section id="variables">
+
+    <h2 class="title">Variables</h2>
+
+    <div class="lesson-card">
+
+        <h3>Creating Variables</h3>
+
+        <div class="code-box">
+let name = "Ramez";
+
+console.log(name);
+        </div>
+
+        <p>
+            Variables store information that can be used later in the program.
+        </p>
+
+    </div>
+
+</section>
+
+<section id="functions">
+
+    <h2 class="title">Functions</h2>
+
+    <div class="lesson-card">
+
+        <h3>Function Example</h3>
+
+        <div class="code-box">
+function welcome(){
+    alert("Welcome To JavaScript!");
+}
+        </div>
+
+    </div>
+
+</section>
+
+<section id="events">
+
+    <h2 class="title">Events</h2>
+
+    <div class="lesson-card">
+
+        <h3>Button Click Event</h3>
+
+        <div class="code-box">
+<button onclick="showMessage()">
+Click Me
+</button>
+        </div>
+
+        <button class="demo-btn" onclick="showMessage()">
+            Try Example
+        </button>
+
+    </div>
+
+</section>
+
+<section id="summary">
+
+    <h2 class="title">Summary</h2>
+
+    <div class="lesson-card">
+
+        <h3>What You Learned</h3>
+
+        <p>
+            ✔ Introduction to JavaScript<br>
+            ✔ Variables<br>
+            ✔ Functions<br>
+            ✔ Events<br>
+            ✔ Interactive Web Pages
+        </p>
+
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 RSY company - All Rights Reserved</p>
+</footer>
+
+<script>
+function showMessage(){
+    alert("Hello! You are learning JavaScript.");
+}
+</script>
+
+</body>
+</html>

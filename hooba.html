@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ramez Sameh Software Engineer</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#0f172a;
+    color:white;
+}
+
+header{
+    background:#1e293b;
+    padding:20px 10%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+    color:#38bdf8;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#38bdf8;
+}
+
+.hero{
+    height:90vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    flex-direction:column;
+}
+
+.hero h1{
+    font-size:60px;
+    margin-bottom:20px;
+}
+
+.hero span{
+    color:#38bdf8;
+}
+
+.hero p{
+    max-width:700px;
+    margin-bottom:30px;
+    color:#cbd5e1;
+}
+
+.btn{
+    background:#38bdf8;
+    color:white;
+    padding:12px 25px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    text-decoration:none;
+}
+
+.btn:hover{
+    background:#0ea5e9;
+}
+
+section{
+    padding:80px 10%;
+}
+
+.title{
+    text-align:center;
+    margin-bottom:40px;
+    font-size:40px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:#1e293b;
+    padding:25px;
+    border-radius:12px;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card h3{
+    color:#38bdf8;
+    margin-bottom:10px;
+}
+
+footer{
+    background:#1e293b;
+    text-align:center;
+    padding:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">RSY company</div>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#services">Services</a>
+        <a href="#courses">Courses</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Learn <span>Programming</span></h1>
+    <p>
+        Welcome to Ramez Sameh Software Engineer Website.
+        Learn Web Development, JavaScript, HTML, CSS and more.
+    </p>
+
+    <a href="#courses" class="btn">Start Learning</a>
+</section>
+
+<section id="services">
+    <h2 class="title">Programming Services</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Web Development</h3>
+            <a href="web devolepment.html" target="_blank" style="text-decoration:none; color:white;">
+            <p>Create modern and responsive websites.</p>
+        </a>
+        </div>
+
+        <div class="card">
+            <h3>Frontend Design</h3>
+            <a href="frontend.html" target="_blank" style="text-decoration:none; color:white;">
+            <p>Professional UI/UX interfaces.</p>
+        </a>
+        </div>
+
+        <div class="card">
+            <h3>Backend Development</h3>
+            <a href="backend.html"target="_blank" style="text-decoration:none; color:white;">
+            <p>Databases and server-side applications.</p>
+            </a>
+        </div>
+
+    </div>
+</section>
+
+<section id="courses">
+    <h2 class="title">Programming Courses</h2>
+
+    <div class="cards">
+
+        <div class="cards">
+            <a href="html.html" target="_blank" style="text-decoration:none; color:white;">
+    <div class="card">
+        <h3>HTML</h3>
+        <p>Learn website structure.</p>
+    </div>
+</a>
+    
+
+        <div class="card">
+            <a href="css.html" target="_blank" style="text-decoration:none; color:white;">
+            <h3>CSS</h3>
+            <p>Learn website design and styling.</p>
+            </a>
+        </div>
+
+        <div class="card">
+            <h3>JavaScript</h3>
+            <a href="java.html" target="_blank" style="text-decoration:none; color:white;">
+            <p>Make websites interactive.</p>
+            </a>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact">
+    <h2 class="title">Contact Us</h2>
+
+    <div class="card">
+        <h3>Email</h3>
+        <p>ramezsameh2024@gmail.com</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 RSY company. All Rights Reserved.</p>
+</footer>
+
+<script>
+console.log("Website Loaded Successfully");
+</script>
+
+</body>
+</html>

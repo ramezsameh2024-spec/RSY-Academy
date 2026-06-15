@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Web Development Learning Hub</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#0f172a;
+    color:white;
+}
+
+header{
+    background:#1e293b;
+    padding:20px 10%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+    color:#38bdf8;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+}
+
+nav a:hover{
+    color:#38bdf8;
+}
+
+.hero{
+    min-height:80vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.hero h1{
+    font-size:60px;
+}
+
+.hero span{
+    color:#38bdf8;
+}
+
+.hero p{
+    max-width:700px;
+    margin-top:20px;
+    line-height:1.8;
+    color:#cbd5e1;
+}
+
+.btn{
+    margin-top:25px;
+    background:#38bdf8;
+    color:white;
+    text-decoration:none;
+    padding:12px 25px;
+    border-radius:8px;
+}
+
+.btn:hover{
+    background:#0ea5e9;
+}
+
+section{
+    padding:80px 10%;
+}
+
+.title{
+    text-align:center;
+    margin-bottom:40px;
+    font-size:40px;
+}
+
+.lesson-card{
+    background:#1e293b;
+    padding:25px;
+    border-radius:12px;
+    margin-bottom:20px;
+}
+
+.lesson-card h3{
+    color:#38bdf8;
+    margin-bottom:15px;
+}
+
+.lesson-card p{
+    line-height:1.8;
+}
+
+.code-box{
+    background:#000;
+    color:#00ff88;
+    padding:15px;
+    border-radius:10px;
+    margin-top:15px;
+    overflow:auto;
+}
+
+footer{
+    background:#1e293b;
+    text-align:center;
+    padding:20px;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <div class="logo">RSY company</div>
+
+    <nav>
+        <a href="hooba.html">Home</a>
+        <a href="#intro">Introduction</a>
+        <a href="#frontend">Frontend</a>
+        <a href="#backend">Backend</a>
+        <a href="#tools">Tools</a>
+        <a href="#summary">Summary</a>
+    </nav>
+</header>
+
+<section class="hero">
+
+    <h1>Learn <span>Web Development</span></h1>
+
+    <p>
+        Learn how websites are built from scratch using HTML, CSS,
+        JavaScript, databases, servers, and modern development tools.
+    </p>
+
+    <a href="#intro" class="btn">Start Learning</a>
+
+</section>
+
+<section id="intro">
+
+    <h2 class="title">What Is Web Development?</h2>
+
+    <div class="lesson-card">
+
+        <h3>Introduction</h3>
+
+        <p>
+            Web Development is the process of creating websites and web applications.
+            It includes designing, coding, testing, and maintaining websites.
+        </p>
+
+    </div>
+
+</section>
+
+<section id="frontend">
+
+    <h2 class="title">Frontend Development</h2>
+
+    <div class="lesson-card">
+
+        <h3>HTML</h3>
+
+        <p>
+            HTML creates the structure of a webpage.
+        </p>
+
+        <div class="code-box">
+&lt;h1&gt;Hello World&lt;/h1&gt;
+        </div>
+
+    </div>
+
+    <div class="lesson-card">
+
+        <h3>CSS</h3>
+
+        <p>
+            CSS styles and designs the webpage.
+        </p>
+
+        <div class="code-box">
+h1{
+    color:blue;
+}
+        </div>
+
+    </div>
+
+    <div class="lesson-card">
+
+        <h3>JavaScript</h3>
+
+        <p>
+            JavaScript adds interactivity.
+        </p>
+
+        <div class="code-box">
+alert("Hello World");
+        </div>
+
+    </div>
+
+</section>
+
+<section id="backend">
+
+    <h2 class="title">Backend Development</h2>
+
+    <div class="lesson-card">
+
+        <h3>Server Side</h3>
+
+        <p>
+            The backend handles databases, authentication,
+            APIs, and business logic.
+        </p>
+
+    </div>
+
+    <div class="lesson-card">
+
+        <h3>Popular Languages</h3>
+
+        <p>
+            PHP, Node.js, Python, Java, and C# are commonly used
+            for backend development.
+        </p>
+
+    </div>
+
+</section>
+
+<section id="tools">
+
+    <h2 class="title">Developer Tools</h2>
+
+    <div class="lesson-card">
+
+        <h3>VS Code</h3>
+
+        <p>
+            One of the most popular code editors for web developers.
+        </p>
+
+    </div>
+
+    <div class="lesson-card">
+
+        <h3>Git & GitHub</h3>
+
+        <p>
+            Used to manage and share code projects.
+        </p>
+
+    </div>
+
+</section>
+
+<section id="summary">
+
+    <h2 class="title">Summary</h2>
+
+    <div class="lesson-card">
+
+        <h3>Learning Path</h3>
+
+        <p>
+            ✔ HTML<br>
+            ✔ CSS<br>
+            ✔ JavaScript<br>
+            ✔ Git & GitHub<br>
+            ✔ Backend Development<br>
+            ✔ Databases<br>
+            ✔ Full Stack Development
+        </p>
+
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 RSY company - All Rights Reserved</p>
+</footer>
+
+</body>
+</html>

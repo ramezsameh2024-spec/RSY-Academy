@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HTML Headings</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#0f172a;
+    color:white;
+}
+
+header{
+    background:#1e293b;
+    padding:20px 10%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+    color:#38bdf8;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+}
+
+nav a:hover{
+    color:#38bdf8;
+}
+
+.hero{
+    min-height:80vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.hero h1{
+    font-size:60px;
+    margin-bottom:20px;
+}
+
+.hero span{
+    color:#38bdf8;
+}
+
+.hero p{
+    max-width:700px;
+    color:#cbd5e1;
+    line-height:1.8;
+}
+
+.btn{
+    margin-top:25px;
+    background:#38bdf8;
+    color:white;
+    text-decoration:none;
+    padding:12px 25px;
+    border-radius:8px;
+}
+
+.btn:hover{
+    background:#0ea5e9;
+}
+
+section{
+    padding:80px 10%;
+}
+
+.title{
+    text-align:center;
+    margin-bottom:40px;
+    font-size:40px;
+}
+
+.lesson-card{
+    background:#1e293b;
+    padding:25px;
+    border-radius:12px;
+    margin-bottom:20px;
+}
+
+.lesson-card h3{
+    color:#38bdf8;
+    margin-bottom:15px;
+}
+
+.lesson-card p{
+    line-height:1.8;
+}
+
+.code-box{
+    background:#000;
+    color:#00ff88;
+    padding:15px;
+    border-radius:10px;
+    margin-top:15px;
+    overflow:auto;
+}
+
+.example-box{
+    background:#111827;
+    padding:20px;
+    border-radius:10px;
+    margin-top:15px;
+}
+
+footer{
+    background:#1e293b;
+    text-align:center;
+    padding:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">RSY company</div>
+
+    <nav>
+        <a href="html.html">Home</a>
+        <a href="#intro">Introduction</a>
+        <a href="#types">Heading Types</a>
+        <a href="#example">Example</a>
+        <a href="#summary">Summary</a>
+    </nav>
+</header>
+
+<section class="hero">
+
+    <h1>HTML <span>Headings</span></h1>
+
+    <p>
+        Learn how to use headings in HTML to organize your content
+        and make web pages easier to read.
+    </p>
+
+    <a href="#intro" class="btn">Start Learning</a>
+
+</section>
+
+<section id="intro">
+
+    <h2 class="title">What Are Headings?</h2>
+
+    <div class="lesson-card">
+
+        <h3>Introduction</h3>
+
+        <p>
+            Headings are used to define titles and subtitles on a webpage.
+            HTML provides six heading levels from h1 to h6.
+        </p>
+
+    </div>
+
+</section>
+
+<section id="types">
+
+    <h2 class="title">Heading Levels</h2>
+
+    <div class="lesson-card">
+
+        <h3>HTML Heading Tags</h3>
+
+        <div class="code-box">
+&lt;h1&gt;Heading 1&lt;/h1&gt;
+&lt;h2&gt;Heading 2&lt;/h2&gt;
+&lt;h3&gt;Heading 3&lt;/h3&gt;
+&lt;h4&gt;Heading 4&lt;/h4&gt;
+&lt;h5&gt;Heading 5&lt;/h5&gt;
+&lt;h6&gt;Heading 6&lt;/h6&gt;
+        </div>
+
+    </div>
+
+</section>
+
+<section id="example">
+
+    <h2 class="title">Live Example</h2>
+
+    <div class="lesson-card">
+
+        <h3>Output</h3>
+
+        <div class="example-box">
+
+            <h1>Heading 1</h1>
+            <h2>Heading 2</h2>
+            <h3>Heading 3</h3>
+            <h4>Heading 4</h4>
+            <h5>Heading 5</h5>
+            <h6>Heading 6</h6>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section id="summary">
+
+    <h2 class="title">Summary</h2>
+
+    <div class="lesson-card">
+
+        <h3>Important Notes</h3>
+
+        <p>
+            ✔ Use h1 for the main page title.<br>
+            ✔ Use h2 for section titles.<br>
+            ✔ Use h3-h6 for smaller subheadings.<br>
+            ✔ Headings help users and search engines understand page structure.
+        </p>
+
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 RSY company - All Rights Reserved</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Frontend Design Learning Hub</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#0f172a;
+    color:white;
+}
+
+header{
+    background:#1e293b;
+    padding:20px 10%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+    color:#38bdf8;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+}
+
+nav a:hover{
+    color:#38bdf8;
+}
+
+.hero{
+    min-height:80vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.hero h1{
+    font-size:60px;
+}
+
+.hero span{
+    color:#38bdf8;
+}
+
+.hero p{
+    max-width:700px;
+    margin-top:20px;
+    line-height:1.8;
+    color:#cbd5e1;
+}
+
+.btn{
+    margin-top:25px;
+    background:#38bdf8;
+    color:white;
+    text-decoration:none;
+    padding:12px 25px;
+    border-radius:8px;
+}
+
+.btn:hover{
+    background:#0ea5e9;
+}
+
+section{
+    padding:80px 10%;
+}
+
+.title{
+    text-align:center;
+    margin-bottom:40px;
+    font-size:40px;
+}
+
+.lesson-card{
+    background:#1e293b;
+    padding:25px;
+    border-radius:12px;
+    margin-bottom:20px;
+}
+
+.lesson-card h3{
+    color:#38bdf8;
+    margin-bottom:15px;
+}
+
+.lesson-card p{
+    line-height:1.8;
+}
+
+.code-box{
+    background:#000;
+    color:#00ff88;
+    padding:15px;
+    border-radius:10px;
+    margin-top:15px;
+    overflow:auto;
+}
+
+footer{
+    background:#1e293b;
+    text-align:center;
+    padding:20px;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <div class="logo">Frontend Design Hub</div>
+
+    <nav>
+        <a href="hooba.html">Home</a>
+        <a href="#intro">Introduction</a>
+        <a href="#ui">UI Design</a>
+        <a href="#ux">UX Design</a>
+        <a href="#responsive">Responsive</a>
+        <a href="#summary">Summary</a>
+    </nav>
+</header>
+
+<section class="hero">
+
+    <h1>Learn <span>Frontend Design</span></h1>
+
+    <p>
+        Learn how to design modern, beautiful, and user-friendly websites
+        using UI/UX principles, colors, typography, and responsive layouts.
+    </p>
+
+    <a href="#intro" class="btn">Start Learning</a>
+
+</section>
+
+<section id="intro">
+
+    <h2 class="title">What Is Frontend Design?</h2>
+
+    <div class="lesson-card">
+
+        <h3>Introduction</h3>
+
+        <p>
+            Frontend Design focuses on the visual appearance of websites.
+            It includes colors, typography, spacing, layouts, icons, and user interaction.
+        </p>
+
+    </div>
+
+</section>
+
+<section id="ui">
+
+    <h2 class="title">UI Design</h2>
+
+    <div class="lesson-card">
+
+        <h3>User Interface Design</h3>
+
+        <p>
+            UI Design is responsible for creating attractive and organized interfaces.
+        </p>
+
+        <div class="code-box">
+Primary Color: #38bdf8
+
+Background: #0f172a
+
+Card Background: #1e293b
+
+Border Radius: 12px
+        </div>
+
+    </div>
+
+</section>
+
+<section id="ux">
+
+    <h2 class="title">UX Design</h2>
+
+    <div class="lesson-card">
+
+        <h3>User Experience</h3>
+
+        <p>
+            UX Design focuses on making websites easy and enjoyable to use.
+        </p>
+
+        <ul style="padding-left:20px; line-height:2;">
+            <li>Easy navigation</li>
+            <li>Fast loading</li>
+            <li>Clear buttons</li>
+            <li>Readable content</li>
+        </ul>
+
+    </div>
+
+</section>
+
+<section id="responsive">
+
+    <h2 class="title">Responsive Design</h2>
+
+    <div class="lesson-card">
+
+        <h3>Mobile Friendly Websites</h3>
+
+        <p>
+            Websites should work perfectly on phones, tablets, and desktops.
+        </p>
+
+        <div class="code-box">
+@media(max-width:768px){
+
+    .container{
+        flex-direction:column;
+    }
+
+}
+        </div>
+
+    </div>
+
+</section>
+
+<section id="summary">
+
+    <h2 class="title">Summary</h2>
+
+    <div class="lesson-card">
+
+        <h3>Frontend Design Roadmap</h3>
+
+        <p>
+            ✔ Color Theory<br>
+            ✔ Typography<br>
+            ✔ UI Design<br>
+            ✔ UX Design<br>
+            ✔ Responsive Design<br>
+            ✔ Accessibility<br>
+            ✔ Modern Layouts
+        </p>
+
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 RSY company - All Rights Reserved</p>
+</footer>
+
+</body>
+</html>

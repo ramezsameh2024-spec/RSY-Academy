@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RSY company</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#0f172a;
+    color:white;
+}
+
+header{
+    background:#1e293b;
+    padding:20px 10%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:sticky;
+    top:0;
+}
+
+.logo{
+    color:#38bdf8;
+    font-size:28px;
+    font-weight:bold;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+}
+
+nav a:hover{
+    color:#38bdf8;
+}
+
+.hero{
+    min-height:90vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.hero h1{
+    font-size:65px;
+}
+
+.hero span{
+    color:#38bdf8;
+}
+
+.hero p{
+    max-width:700px;
+    margin-top:20px;
+    color:#cbd5e1;
+    line-height:1.8;
+}
+
+.btn{
+    margin-top:25px;
+    background:#38bdf8;
+    color:white;
+    text-decoration:none;
+    padding:12px 25px;
+    border-radius:8px;
+}
+
+.btn:hover{
+    background:#0ea5e9;
+}
+
+section{
+    padding:80px 10%;
+}
+
+.title{
+    text-align:center;
+    font-size:40px;
+    margin-bottom:40px;
+}
+
+.lesson-card{
+    background:#1e293b;
+    padding:25px;
+    border-radius:12px;
+    margin-bottom:20px;
+}
+
+.lesson-card h3{
+    color:#38bdf8;
+    margin-bottom:15px;
+}
+
+.lesson-card p{
+    line-height:1.8;
+}
+
+.code-box{
+    background:#000;
+    color:#00ff88;
+    padding:15px;
+    border-radius:10px;
+    margin-top:15px;
+    overflow:auto;
+}
+
+footer{
+    background:#1e293b;
+    text-align:center;
+    padding:20px;
+}
+
+@media(max-width:768px){
+
+header{
+    flex-direction:column;
+}
+
+nav{
+    margin-top:15px;
+}
+
+.hero h1{
+    font-size:40px;
+}
+
+.title{
+    font-size:30px;
+}
+
+}
+</style>
+</head>
+<body>
+
+<header>
+    <div class="logo">RSY company</div>
+
+    <nav>
+        <a href="hooba.html">Home</a>
+        <a href="#intro">Intro</a>
+        <a href="#basics">Basics</a>
+        <a href="#flexbox">Flexbox</a>
+        <a href="#grid">Grid</a>
+        <a href="#responsive">Responsive</a>
+    </nav>
+</header>
+
+<section class="hero">
+
+    <h1>Learn <span>CSS</span></h1>
+
+    <p>
+        Learn CSS from beginner to advanced and build beautiful modern websites.
+    </p>
+
+    <a href="#intro" class="btn">Start Learning</a>
+
+</section>
+
+<section id="intro">
+
+    <h2 class="title">What Is CSS?</h2>
+
+    <div class="lesson-card">
+        <h3>Introduction</h3>
+
+        <p>
+            CSS stands for Cascading Style Sheets.
+            It is used to style HTML pages and control colors,
+            layouts, spacing, fonts, animations and responsiveness.
+        </p>
+    </div>
+
+</section>
+
+<section id="basics">
+
+    <h2 class="title">CSS Basics</h2>
+
+    <div class="lesson-card">
+
+        <h3>Text Color</h3>
+
+        <p>The color property changes text color.</p>
+
+        <div class="code-box">
+h1{
+    color:red;
+}
+        </div>
+
+    </div>
+
+    <div class="lesson-card">
+
+        <h3>Background Color</h3>
+
+        <p>The background-color property changes the background.</p>
+
+        <div class="code-box">
+body{
+    background-color:black;
+}
+        </div>
+
+    </div>
+
+    <div class="lesson-card">
+
+        <h3>Padding & Margin</h3>
+
+        <div class="code-box">
+div{
+    padding:20px;
+    margin:20px;
+}
+        </div>
+
+    </div>
+
+</section>
+
+<section id="flexbox">
+
+    <h2 class="title">Flexbox</h2>
+
+    <div class="lesson-card">
+
+        <h3>Center Items</h3>
+
+        <p>Flexbox helps align items easily.</p>
+
+        <div class="code-box">
+.container{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+        </div>
+
+    </div>
+
+</section>
+
+<section id="grid">
+
+    <h2 class="title">CSS Grid</h2>
+
+    <div class="lesson-card">
+
+        <h3>Create Columns</h3>
+
+        <div class="code-box">
+.grid{
+    display:grid;
+    grid-template-columns:1fr 1fr 1fr;
+    gap:20px;
+}
+        </div>
+
+    </div>
+
+</section>
+
+<section id="responsive">
+
+    <h2 class="title">Responsive Design</h2>
+
+    <div class="lesson-card">
+
+        <h3>Media Queries</h3>
+
+        <p>Make websites work on all screen sizes.</p>
+
+        <div class="code-box">
+@media(max-width:768px){
+
+    .container{
+        flex-direction:column;
+    }
+
+}
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 RSY company - All Rights Reserved</p>
+</footer>
+
+</body>
+</html>

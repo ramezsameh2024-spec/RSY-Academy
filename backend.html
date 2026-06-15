@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Backend Development Learning Hub</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#0f172a;
+    color:white;
+}
+
+header{
+    background:#1e293b;
+    padding:20px 10%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+    color:#38bdf8;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+}
+
+nav a:hover{
+    color:#38bdf8;
+}
+
+.hero{
+    min-height:80vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.hero h1{
+    font-size:60px;
+}
+
+.hero span{
+    color:#38bdf8;
+}
+
+.hero p{
+    max-width:700px;
+    margin-top:20px;
+    line-height:1.8;
+    color:#cbd5e1;
+}
+
+.btn{
+    margin-top:25px;
+    background:#38bdf8;
+    color:white;
+    text-decoration:none;
+    padding:12px 25px;
+    border-radius:8px;
+}
+
+.btn:hover{
+    background:#0ea5e9;
+}
+
+section{
+    padding:80px 10%;
+}
+
+.title{
+    text-align:center;
+    margin-bottom:40px;
+    font-size:40px;
+}
+
+.lesson-card{
+    background:#1e293b;
+    padding:25px;
+    border-radius:12px;
+    margin-bottom:20px;
+}
+
+.lesson-card h3{
+    color:#38bdf8;
+    margin-bottom:15px;
+}
+
+.lesson-card p{
+    line-height:1.8;
+}
+
+.code-box{
+    background:#000;
+    color:#00ff88;
+    padding:15px;
+    border-radius:10px;
+    margin-top:15px;
+    overflow:auto;
+}
+
+footer{
+    background:#1e293b;
+    text-align:center;
+    padding:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">RSY company</div>
+
+    <nav>
+        <a href="hooba.html">Home</a>
+        <a href="#intro">Introduction</a>
+        <a href="#server">Server</a>
+        <a href="#database">Database</a>
+        <a href="#languages">Languages</a>
+        <a href="#summary">Summary</a>
+    </nav>
+</header>
+
+<section class="hero">
+
+    <h1>Learn <span>Backend Development</span></h1>
+
+    <p>
+        Learn how websites process data, manage users,
+        connect to databases, and run on servers.
+    </p>
+
+    <a href="#intro" class="btn">Start Learning</a>
+
+</section>
+
+<section id="intro">
+
+    <h2 class="title">What Is Backend Development?</h2>
+
+    <div class="lesson-card">
+
+        <h3>Introduction</h3>
+
+        <p>
+            Backend Development is responsible for everything
+            that happens behind the scenes of a website,
+            including databases, servers, authentication,
+            and APIs.
+        </p>
+
+    </div>
+
+</section>
+
+<section id="server">
+
+    <h2 class="title">Servers</h2>
+
+    <div class="lesson-card">
+
+        <h3>What Is a Server?</h3>
+
+        <p>
+            A server receives requests from users and sends
+            back the required data or web pages.
+        </p>
+
+        <div class="code-box">
+User ➜ Request ➜ Server
+
+Server ➜ Response ➜ User
+        </div>
+
+    </div>
+
+</section>
+
+<section id="database">
+
+    <h2 class="title">Databases</h2>
+
+    <div class="lesson-card">
+
+        <h3>Why Databases?</h3>
+
+        <p>
+            Databases store information such as user accounts,
+            passwords, products, and website content.
+        </p>
+
+        <div class="code-box">
+Users Table
+
+ID | Name | Email
+
+1  | Ahmed | ahmed@email.com
+2  | Ali   | ali@email.com
+        </div>
+
+    </div>
+
+</section>
+
+<section id="languages">
+
+    <h2 class="title">Backend Languages</h2>
+
+    <div class="lesson-card">
+
+        <h3>Popular Technologies</h3>
+
+        <p>
+            Backend developers commonly use:
+        </p>
+
+        <ul style="padding-left:20px;line-height:2;">
+            <li>Node.js</li>
+            <li>PHP</li>
+            <li>Python</li>
+            <li>Java</li>
+            <li>C#</li>
+        </ul>
+
+    </div>
+
+</section>
+
+<section id="summary">
+
+    <h2 class="title">Backend Roadmap</h2>
+
+    <div class="lesson-card">
+
+        <h3>Learning Path</h3>
+
+        <p>
+            ✔ Learn HTML & CSS<br>
+            ✔ Learn JavaScript<br>
+            ✔ Learn Node.js or PHP<br>
+            ✔ Learn Databases (MySQL, MongoDB)<br>
+            ✔ Learn APIs<br>
+            ✔ Learn Authentication<br>
+            ✔ Build Full Stack Projects
+        </p>
+
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 RSY company - All Rights Reserved</p>
+</footer>
+
+</body>
+</html>

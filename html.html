@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RSY company</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#0f172a;
+    color:white;
+}
+
+header{
+    background:#1e293b;
+    padding:20px 10%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+    color:#38bdf8;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+}
+
+nav a:hover{
+    color:#38bdf8;
+}
+
+.hero{
+    min-height:90vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    text-align:center;
+    padding:20px;
+}
+
+.hero h1{
+    font-size:60px;
+    margin-bottom:15px;
+}
+
+.hero span{
+    color:#38bdf8;
+}
+
+.hero p{
+    max-width:700px;
+    color:#cbd5e1;
+    margin-bottom:25px;
+}
+
+.btn{
+    background:#38bdf8;
+    color:white;
+    text-decoration:none;
+    padding:12px 25px;
+    border-radius:8px;
+}
+
+.btn:hover{
+    background:#0ea5e9;
+}
+
+section{
+    padding:80px 10%;
+}
+
+.title{
+    text-align:center;
+    font-size:40px;
+    margin-bottom:40px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:#1e293b;
+    padding:25px;
+    border-radius:12px;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card h3{
+    color:#38bdf8;
+    margin-bottom:10px;
+}
+
+.lesson-btn{
+    display:inline-block;
+    margin-top:15px;
+    background:#38bdf8;
+    color:white;
+    text-decoration:none;
+    padding:8px 15px;
+    border-radius:6px;
+}
+
+.lesson-btn:hover{
+    background:#0ea5e9;
+}
+
+.code-box{
+    background:black;
+    padding:20px;
+    border-radius:10px;
+    overflow:auto;
+    margin-top:20px;
+    color:#00ff88;
+}
+
+footer{
+    background:#1e293b;
+    text-align:center;
+    padding:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">RSY company</div>
+
+    <nav>
+        <a href="hooba.html">Home</a>
+        <a href="#lessons">Lessons</a>
+        <a href="#examples">Examples</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <h1>Learn <span>HTML</span></h1>
+
+    <p>
+        Start your journey in web development.
+        Learn HTML from beginner to advanced with simple lessons and examples.
+    </p>
+
+    <a href="#lessons" class="btn">Start Learning</a>
+</section>
+
+<section id="lessons">
+    <h2 class="title">HTML Lessons</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Introduction to HTML</h3>
+            <p>Learn what HTML is and how web pages are built.</p>
+            <a href="introduction.html" target="_blank" class="lesson-btn">Open Lesson</a>
+        </div>
+
+        <div class="card">
+            <h3>HTML Headings</h3>
+            <p>Learn how to use headings from h1 to h6.</p>
+            <a href="headings.html" target="_blank" class="lesson-btn">Open Lesson</a>
+        </div>
+
+        <div class="card">
+            <h3>HTML Links</h3>
+            <p>Learn how to create hyperlinks.</p>
+            <a href="links.html" target="_blank" class="lesson-btn">Open Lesson</a>
+        </div>
+
+    </div>
+</section>
+
+<section id="examples">
+    <h2 class="title">Example Code</h2>
+
+    <div class="code-box">
+&lt;!DOCTYPE html&gt;<br>
+&lt;html&gt;<br>
+&lt;head&gt;<br>
+&nbsp;&nbsp;&lt;title&gt;My First Page&lt;/title&gt;<br>
+&lt;/head&gt;<br>
+&lt;body&gt;<br>
+&nbsp;&nbsp;&lt;h1&gt;Hello World&lt;/h1&gt;<br>
+&lt;/body&gt;<br>
+&lt;/html&gt;
+    </div>
+</section>
+
+<section id="contact">
+    <h2 class="title">Contact</h2>
+
+    <div class="card">
+        <h3>Email</h3>
+        <p>ramezsameh2024@gmail.com</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 RSY company - All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
